@@ -1,0 +1,20 @@
+[project]
+name = "ml-from-scratch"
+version = "0.1.0"
+description = "Implementing modern deep learning (transformers, embeddings, ViT, CLIP, retrieval, interpretability) from scratch — a learning repo."
+requires-python = ">=3.13"
+
+# Core deps only. Per-topic libraries (timm, faiss, peft, transformer-lens, ...)
+# are added when you reach that notebook — see each notebook's setup cell and the
+# README "Where to run" column. Add with:  uv add <package>
+dependencies = [
+    "torch",          # MPS backend on Apple Silicon; CUDA on Colab
+    "numpy",
+    "matplotlib",
+    "jupyterlab",     # run locally:  uv run jupyter lab
+    "ipykernel",
+]
+
+[tool.uv]
+# Notebooks are the unit of work; no package build step needed.
+package = false

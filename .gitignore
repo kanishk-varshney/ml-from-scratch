@@ -1,0 +1,17 @@
+# data & artifacts (keep the repo light; regenerate locally)
+data/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# os
+.DS_Store

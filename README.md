@@ -1,7 +1,6 @@
 # ml-from-scratch
 
-Modern deep learning, implemented by hand to understand it. One notebook per topic.
-I write the core code; AI only scaffolds (see [AGENTS.md](AGENTS.md)).
+Modern deep learning techniques, implemented from scratch to aid understanding. One notebook per topic.
 
 ```bash
 uv sync && uv run jupyter lab     # local, Apple MPS. ☁️ = needs Colab CUDA.
@@ -33,4 +32,4 @@ uv sync && uv run jupyter lab     # local, Apple MPS. ☁️ = needs Colab CUDA.
 | 22 | Training & Normalization mechanics | 💻 |
 | 23 | Alignment: SFT → DPO | ☁️ |
 
-Per-topic libs added as I go (`uv add <pkg>`). 21–23 are optional extensions.
+Per-topic libs added as I go. Use `uv add <pkg>` to install topic-specific packages. 21–23 are optional extensions.

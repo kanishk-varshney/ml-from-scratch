@@ -8,11 +8,12 @@ requires-python = ">=3.13"
 # are added when you reach that notebook — see each notebook's setup cell and the
 # README "Where to run" column. Add with:  uv add <package>
 dependencies = [
-    "torch",          # MPS backend on Apple Silicon; CUDA on Colab
+    "torch", # MPS backend on Apple Silicon; CUDA on Colab
     "numpy",
     "matplotlib",
-    "jupyterlab",     # run locally:  uv run jupyter lab
+    "jupyterlab", # run locally:  uv run jupyter lab
     "ipykernel",
+    "datasets<4",
 ]
 
 [tool.uv]
